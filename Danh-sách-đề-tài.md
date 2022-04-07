@@ -6,7 +6,7 @@ Danh sách các đề tài được các thành viên CLB ICON đăng kí và ph
 | 3   | Text Summarization                    | 5XXXXXXX |                         | --/----   |
 | 4   | Face Detection                        | 5XXXXXXX |                         | --/----   |
 | 5   | Face Recognition                      | 5XXXXXXX |                         | --/----   |
-| 6   | OCR ảnh biểu thức toán sang latex     | C1900015 |                         | --/----   |
+| 6   | OCR ảnh biểu thức toán sang latex     | C1900015 | Liễu Thanh Lam          | --/----   |
 | 7   | NER                                   | 520H0074 | Cao Đăng Khoa           | --/----   |
 |     |                                       | 52000695 | Phạm Nguyễn Khôi Nguyên | --/----   |
 | 8   | Giải thuật di truyền xếp lịch Seminar | 52100841 |                         | --/----   |
