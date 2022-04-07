@@ -1,9 +1,9 @@
 Danh sách các đề tài được các thành viên CLB ICON đăng kí và phát triển
 |     | Đề tài                                | MSSV     | Thành viên              | Thời gian |
 | --- | ------------------------------------- | -------- | ------------------------| --------- |
-| 1   | Classification                        | 5XXXXXXX |                         | --/----   |
+| 1   | Classification                        | 519K0013 | Nguyễn Đình Minh Khôi   | --/----   |
 | 2   | Sentiment Analysis                    | 52100911 |                         | --/----   |
-| 3   | Text Summarization                    | 5XXXXXXX |                         |  --/----   |
+| 3   | Text Summarization                    | 5XXXXXXX |                         | --/----   |
 | 4   | Face Detection                        | 5XXXXXXX |                         | --/----   |
 | 5   | Face Recognition                      | 5XXXXXXX |                         | --/----   |
 | 6   | OCR ảnh biểu thức toán sang latex     | C1900015 |                         | --/----   |
